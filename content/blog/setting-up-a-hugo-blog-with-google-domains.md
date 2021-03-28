@@ -101,7 +101,7 @@ jobs:
   then go to DNS on the left menu and scroll to the bottom of the page, there you should see a personalised resources section, 
   you have to plug in the IP address of gh-pages, like so : 
 
-  ![google dns config](/images/google-dns-config.png)
+![google dns config](/images/google-dns-config.png)
 
 I added a www redirection to make sure that when someone types www.spageti.dev he's redirected correctly to spageti.dev
 
