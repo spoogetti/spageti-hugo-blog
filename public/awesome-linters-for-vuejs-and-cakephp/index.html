@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="shortcut icon" href="https://spageti.dev/images/favicon.png" />
+<title>Awesome linters for vueJS and CakePHP | 🍝 Spageti.dev 🍝</title>
+<meta name="title" content="Awesome linters for vueJS and CakePHP" />
+<meta name="description" content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm." />
+<meta name="keywords" content="php,cakephp,vue," />
+
+
+<meta property="og:title" content="Awesome linters for vueJS and CakePHP" />
+<meta property="og:description" content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://spageti.dev/awesome-linters-for-vuejs-and-cakephp/" /><meta property="og:image" content="https://spageti.dev/images/share.png"/><meta property="article:section" content="blog" />
+<meta property="article:published_time" content="2021-01-20T00:00:00&#43;00:00" />
+<meta property="article:modified_time" content="2021-01-20T00:00:00&#43;00:00" /><meta property="og:site_name" content="Romain 👨‍💻 Roubaix&#39;s blog" />
+
+
+
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://spageti.dev/images/share.png"/>
+
+<meta name="twitter:title" content="Awesome linters for vueJS and CakePHP"/>
+<meta name="twitter:description" content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm."/>
+
+
+
+<meta itemprop="name" content="Awesome linters for vueJS and CakePHP">
+<meta itemprop="description" content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm."><meta itemprop="datePublished" content="2021-01-20T00:00:00&#43;00:00" />
+<meta itemprop="dateModified" content="2021-01-20T00:00:00&#43;00:00" />
+<meta itemprop="wordCount" content="443"><meta itemprop="image" content="https://spageti.dev/images/share.png"/>
+<meta itemprop="keywords" content="php,cakephp,vue," />
+<meta name="referrer" content="no-referrer-when-downgrade" />
+
+  <style>
+  body {
+    font-family: Verdana, sans-serif;
+    margin: auto;
+    padding: 20px;
+    max-width: 720px;
+    text-align: left;
+    background-color: #fff;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+    color: #444;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  strong,
+  b {
+    color: #222;
+  }
+
+  a {
+    color: #3273dc;
+     
+  }
+
+  .title {
+    text-decoration: none;
+    border: 0;
+  }
+
+  .title span {
+    font-weight: 400;
+  }
+
+  nav a {
+    margin-right: 10px;
+  }
+
+  textarea {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  input {
+    font-size: 16px;
+  }
+
+  content {
+    line-height: 1.6;
+  }
+
+  table {
+    width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  code {
+    padding: 2px 5px;
+    background-color: #f2f2f2;
+  }
+
+  pre code {
+    color: #222;
+    display: block;
+    padding: 20px;
+    white-space: pre-wrap;
+    font-size: 14px;
+  }
+
+  blockquote {
+    border-left: 1px solid #999;
+    color: #222;
+    padding-left: 20px;
+    font-style: italic;
+  }
+
+  footer {
+    padding: 25px;
+    text-align: center;
+  }
+
+  .helptext {
+    color: #777;
+    font-size: small;
+  }
+
+  .errorlist {
+    color: #eba613;
+    font-size: small;
+  }
+
+   
+  ul.blog-posts {
+    list-style-type: none;
+    padding: unset;
+  }
+
+  ul.blog-posts li {
+    display: flex;
+  }
+
+  ul.blog-posts li span {
+    flex: 0 0 130px;
+  }
+
+  ul.blog-posts li a:visited {
+    color: #8b6fcb;
+  }
+
+  @media (prefers-color-scheme: light) {
+    body {
+      background-color: #333;
+      color: #ddd;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    strong,
+    b {
+      color: #eee;
+    }
+
+    a {
+      color: #8cc2dd;
+    }
+
+    code {
+      background-color: #777;
+    }
+
+    pre code {
+      color: #ddd;
+    }
+
+    blockquote {
+      color: #ccc;
+    }
+
+    textarea,
+    input {
+      background-color: #252525;
+      color: #ddd;
+    }
+
+    .helptext {
+      color: #aaa;
+    }
+  }
+
+</style>
+
+</head>
+
+<body>
+  <header><a href="/" class="title">
+  <h2>🍝 Spageti.dev 🍝</h2>
+</a>
+<nav><a href="/">Home</a>
+
+<a href="/about/">About</a>
+
+
+<a href="/blog">Blog</a>
+
+</nav>
+</header>
+  <main>
+
+<h1>Awesome linters for vueJS and CakePHP</h1>
+<p>
+  <i>
+    <time datetime='2021-01-20' pubdate>
+      20 Jan, 2021
+    </time>
+  </i>
+</p>
+
+<content>
+  <p>Recently my company ran a campaign on best practices.<br>
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.</p>
+<p>In my quest to improve the quality of my code I stumbled upon magical tools called linters, 
+I already used some before in Java projects but never on PHP or VueJS.</p>
+<p>Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm.</p>
+<p>Please excuse the lack of explanation, I provide the links where I found the commands if you&rsquo;re curious about how a certain command work.</p>
+<hr>
+<h2 id="for-php">For php</h2>
+<p><a href="https://github.com/Dealerdirect/phpcodesniffer-composer-installer">PHP code sniffer</a></p>
+<p>Installation instructions (tldr. from the documentation above):<br>
+<code>composer require --dev dealerdirect/phpcodesniffer-composer-installer</code></p>
+<p>This linter shows every error or warnings without doing much more. 
+The next command offer the possibility to automatically fix some syntax issues like useless white spaces.<br>
+<code>vendor/bin/phpcs(.bat if on Windows) --colors -p -s --standard=CakePHP /path/to/code/ (src in my case)</code></p>
+<p><a href="https://github.com/squizlabs/PHP_CodeSniffer/wiki/Fixing-Errors-Automatically">Link to get more info about the syntax fixer</a>
+<code>vendor\bin\phpcbf(.bat) src</code><br>
+-&gt; Simple yet powerful command to fix everything (except adding comments, phpcbf is a magician, not a writter)</p>
+<p><strong>PSR-1 and PSR-2</strong><br>
+<a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md">PSR-1 is a basic syntax coding standard for PHP</a>
+<a href="https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md">PSR-2 offers more advanced syntax coding standard for PHP</a></p>
+<hr>
+<h2 id="for-vuejs">For VueJS</h2>
+<p>Installation instructions:<br>
+<code>npm install --save-dev eslint eslint-plugin-vue</code><br>
+This command allow to run the following command:<br>
+<code>eslint --ext .js,.vue js</code> (the last parameter &lsquo;js&rsquo; is the folder you want to run your linter on, this file contains all of my vue files in my project)
+Her role is to highlight all the problems in the project.<br>
+Plus you can add &ndash;fix to fix most of the syntax problems listed ! (it fixed indentation in a bad way in my project, so I wouldn&rsquo;t really recommend it)</p>
+<p>A tip on their documentation hint that if you install the following component, a npm script is automatically added, this script is called lint (npm run lint), 
+it does exactly the same thing as the command above.</p>
+<p>It may be slightly more practical as you don&rsquo;t have to be digging in your projects folders to find your vue files and run the command above on them.<br>
+<a href="https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-eslint">Infos about the CLI plugin for eslint</a></p>
+<p><a href="https://eslint.vuejs.org/user-guide/#installation">And more infos about the installation process</a></p>
+<p>With the following .eslintrc.js file at the root of the project (I&rsquo;m using vueJS 2)</p>
+<h3 id="eslintrcjs">.eslintrc.js</h3>
+<pre><code>module.exports = {
+    extends: [
+        // add more generic rulesets here, such as:
+        'eslint:recommended',
+        'plugin:vue/essential',
+        'plugin:vue/strongly-recommended',
+        'plugin:vue/recommended',
+    ],
+    rules: {
+        // override/add rules settings here, such as:
+        // 'vue/no-unused-vars': 'error'
+    }
+}
+</code></pre><p>With the setup of the IDE it makes a pretty good combination :
+<a href="https://www.jetbrains.com/help/idea/eslint.html">JetBrain&rsquo;s PHPStorm installation process for eslint</a></p>
+<p><img src="/images/eslint-phpstorm-settings.png" alt="eslint phpstorm settings"></p>
+
+</content>
+<p>
+  
+  <a href="https://spageti.dev/blog/php/">#php</a>
+  
+  <a href="https://spageti.dev/blog/cakephp/">#cakephp</a>
+  
+  <a href="https://spageti.dev/blog/vue/">#vue</a>
+  
+</p>
+
+  </main>
+  <footer>Made with <a href="https://github.com/janraasch/hugo-bearblog/">Hugo ʕ•ᴥ•ʔ Bear</a>
+</footer>
+
+    
+</body>
+
+</html>

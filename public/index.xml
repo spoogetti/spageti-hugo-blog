@@ -1,11 +1,136 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hugo ʕ•ᴥ•ʔ Bear Blog</title>
-    <link>https://example.com/</link>
-    <description>Recent content on Hugo ʕ•ᴥ•ʔ Bear Blog</description>
+    <title>🍝 Spageti.dev 🍝</title>
+    <link>https://spageti.dev/</link>
+    <description>Recent content on 🍝 Spageti.dev 🍝</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
-    <copyright>Copyright © 2020, Jane Doe.</copyright><atom:link href="https://example.com/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>Copyright © 2020, Roubaix Romain.</copyright>
+    <lastBuildDate>Sun, 04 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://spageti.dev/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My collection of portfolios</title>
+      <link>https://spageti.dev/my-collection-of-portfolios/</link>
+      <pubDate>Sun, 04 Apr 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/my-collection-of-portfolios/</guid>
+      <description>In this blog post, I&amp;rsquo;m going to list all the interesting portfolios and blogs I stumbled upon, I&amp;rsquo;ll also attempt to describe why I think they&amp;rsquo;re interesting.
+1 - Jordon Baade You can consult his portfolio here.
+I like this one because it&amp;rsquo;s simple yet effective, I particularly like the presentation of the CV page. The blog part is dead or not yet used with the last of two posts posted in 2018.</description>
+    </item>
+    
+    <item>
+      <title>Installation and usage of vee-validate</title>
+      <link>https://spageti.dev/installation-and-usage-of-vee-validate/</link>
+      <pubDate>Sat, 27 Mar 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/installation-and-usage-of-vee-validate/</guid>
+      <description>This week I had to find a way to properly validate the 48 forms present on the website I&amp;rsquo;m working on.
+In vue 2 there are three main ways to validate forms :
+ through the vee-validate framework through the vuelidate framework all by hand  I experienced the three and finally opted to use the first option, the vee-validate framework.
+Upon testing, I found that vuelidate is lacking critical features and is overall less convenient to use than vee-validate.</description>
+    </item>
+    
+    <item>
+      <title>Setting up a hugo blog with google domains</title>
+      <link>https://spageti.dev/setting-up-a-hugo-blog-with-google-domains/</link>
+      <pubDate>Sun, 21 Mar 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/setting-up-a-hugo-blog-with-google-domains/</guid>
+      <description>In this article I&amp;rsquo;ll try to detail how I set up the blog you&amp;rsquo;re reading.
+First thing I did was to register spageti.dev on google domains.
+It cost me a grand total of 12 euros for a year which is quite expensive but I really wanted this url. 😁
+Actually registering the domain should be the last thing you do, but I felt like it would motivate me to put online something under the address.</description>
+    </item>
+    
+    <item>
+      <title>Vue testing setup</title>
+      <link>https://spageti.dev/vue-testing-setup/</link>
+      <pubDate>Sat, 06 Mar 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/vue-testing-setup/</guid>
+      <description>In this article I&amp;rsquo;ll try to explain how I set up my vue testing env with NPM, Jest and Babel.
+most of it is taken from VueSchool, coupled with my personal understanding and tools.
+First install all the packages :
+&amp;quot;@jest/globals&amp;quot;: &amp;quot;^26.6.2&amp;quot;,&amp;quot;@vue/test-utils&amp;quot;: &amp;quot;^1.1.3&amp;quot;,&amp;quot;jest&amp;quot;: &amp;quot;^26.6.3&amp;quot;,&amp;quot;jest-serializer-vue&amp;quot;: &amp;quot;^2.0.2&amp;quot;,&amp;quot;vue-jest&amp;quot;: &amp;quot;^3.0.7&amp;quot;,With the npm install command :
+npm install vue-template-compiler @jest/globals @vue/test-utils jest jest-serializer-vue vue-jest
+After installing the proper dependencies, we have to create the proper config and scripts to execute our tests, three files are required for this : All three should be located at the root of your project</description>
+    </item>
+    
+    <item>
+      <title>On using dvorak</title>
+      <link>https://spageti.dev/on-using-dvorak/</link>
+      <pubDate>Mon, 01 Mar 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/on-using-dvorak/</guid>
+      <description>This week I realized that for some time I stagnated at around 65 wpm and can&amp;rsquo;t go much fastest without putting a lot more efforts, I still need to gain some muscle memory to rapidly type special characters and uppercase letters or I could use a keyboard disposition much more adapted to typing fast and more important, comfortably, yes I&amp;rsquo;m going to brag about why Dvorak is a superior keyboard layout.</description>
+    </item>
+    
+    <item>
+      <title>My first app/game with Godot - February</title>
+      <link>https://spageti.dev/my-first-app/game-with-godot-february/</link>
+      <pubDate>Sun, 21 Feb 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/my-first-app/game-with-godot-february/</guid>
+      <description>This february I&amp;rsquo;m working on my first game prototype, I say prototype because I&amp;rsquo;m still too slow to produce anything coherent or polished.
+The first few months will be focused on learning the mechanics of the Godot Engine practically, I spent january completing the tutorials on the website and now I plunge my hands in the dirt.
+I tried to make an armagetron clone which is himself a clone of the light cycle scene from the movie Tron (both old and new version has a scene of light bikes).</description>
+    </item>
+    
+    <item>
+      <title>2021 Objectives</title>
+      <link>https://spageti.dev/2021-objectives/</link>
+      <pubDate>Sun, 14 Feb 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/2021-objectives/</guid>
+      <description>This small post will sum up some of my objectives for 2021, we&amp;rsquo;ll see if all of them are completed next year for the 2022 objectives list !
+First, I have to keep in mind that 2021 will be another rough year, with the pandemic still lurking behind our backs, I consider myself on the good side of the pandemic, but the social impact is still pretty hard.
+&amp;ldquo;2021&amp;rdquo;, It feels like we&amp;rsquo;re in the future, let&amp;rsquo;s act like it.</description>
+    </item>
+    
+    <item>
+      <title>Awesome linters for vueJS and CakePHP</title>
+      <link>https://spageti.dev/awesome-linters-for-vuejs-and-cakephp/</link>
+      <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/awesome-linters-for-vuejs-and-cakephp/</guid>
+      <description>Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&amp;rsquo;s PHPStorm.</description>
+    </item>
+    
+    <item>
+      <title>Introduction To My Web Developer Blog</title>
+      <link>https://spageti.dev/introduction-to-my-web-developer-blog/</link>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/introduction-to-my-web-developer-blog/</guid>
+      <description>This is my personal blog template. It&amp;rsquo;ll act as a diary to keep memory of most of the things I do.
+I won&amp;rsquo;t self-promote until I feel like what I have to say deserve to be known to the world (most likely never ever).
+Everything will be written in an approximate english as it is not my native tongue.
+This is a v2, the first version was made with Gatsby, but it was bloated with useless js and too hard to maintain compared to the time I planned to invest in this website.</description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>https://spageti.dev/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/</guid>
+      <description>Example d&amp;rsquo;usage de vee-validate dans un component : L&amp;rsquo;exemple complet est disponible dans le component AddEditlearner.vue
+&amp;lt;ValidationObserver ref=&amp;#34;form&amp;#34;&amp;gt; &amp;lt;form class=&amp;#34;text-center&amp;#34; @submit.prevent&amp;gt; &amp;lt;ValidationProvider name=&amp;#34;email&amp;#34; rules=&amp;#34;required|email&amp;#34;&amp;gt; &amp;lt;input id=&amp;#34;email&amp;#34; v-model=&amp;#34;learner.email&amp;#34; type=&amp;#34;email&amp;#34; name=&amp;#34;email&amp;#34; placeholder=&amp;#34;E-mail&amp;#34;&amp;gt; &amp;lt;/ValidationProvider&amp;gt; &amp;lt;a href=&amp;#34;#&amp;#34; class=&amp;#34;btn btn-primary&amp;#34; @click.prevent=&amp;#34;postLearner(true)&amp;#34;&amp;gt; Save the learner &amp;lt;/a&amp;gt; &amp;lt;/form&amp;gt; &amp;lt;/ValidationObserver&amp;gt; Comparé à un formulaire classique, il y a quelques balises en plus : Le ValidationObserver entoure toujours le form, il faut lui donner un attribut ref unique pour le rendre accessible dans les méthodes du composant.</description>
+    </item>
+    
+    <item>
+      <title>About</title>
+      <link>https://spageti.dev/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/about/</guid>
+      <description>About me - A small introduction College education Everything written here is also on my linkedin profile, in a much more visual way&amp;hellip;
+I began my college formation at the university of Bordeaux with what we call in France a &amp;lsquo;Technological University Diploma&amp;rsquo;, a two-year program of maths and computer science where I grasped every aspect of computer science, from assembly to web dev through C++ and Ocaml. with this you&amp;rsquo;re supposed to be employable.</description>
+    </item>
+    
   </channel>
 </rss>

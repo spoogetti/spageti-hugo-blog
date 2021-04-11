@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>php on 🍝 Spageti.dev 🍝</title>
+    <link>https://spageti.dev/blog/php/</link>
+    <description>Recent content in php on 🍝 Spageti.dev 🍝</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-US</language>
+    <copyright>Copyright © 2020, Roubaix Romain.</copyright>
+    <lastBuildDate>Wed, 20 Jan 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://spageti.dev/blog/php/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Awesome linters for vueJS and CakePHP</title>
+      <link>https://spageti.dev/awesome-linters-for-vuejs-and-cakephp/</link>
+      <pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate>
+      
+      <guid>https://spageti.dev/awesome-linters-for-vuejs-and-cakephp/</guid>
+      <description>Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&amp;rsquo;s PHPStorm.</description>
+    </item>
+    
+  </channel>
+</rss>
