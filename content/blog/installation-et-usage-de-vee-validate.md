@@ -1,3 +1,10 @@
+---
+title: 'Installation and usage of vee-validate'
+tags: ["vue"]
+draft: true
+date: '2021-03-27'
+---
+
 
 Example d'usage de vee-validate dans un component :
 L'exemple complet est disponible dans le component AddEditlearner.vue
