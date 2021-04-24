@@ -92,3 +92,27 @@ z::!
 
 I then use ahk to transform this script to a .exe file with the converter that's bundled with ahk.
 
+Addendum 2 : 
+
+I recently installed the dvorak keyboard on my second computer and realized that ahk provides a script that's run at OS startup. 
+An issue I stumbled upon with this solution is when using IntellijIdea for example, 
+the script replacing your key combinations have to be launched with admin privilege to work.
+
+The issue arise when you start the script with automatic startup, it can't be done in admin without a little bifurcation.  
+I found the solution here:   
+[StackOverflow link](https://stackoverflow.com/questions/41723490/how-to-build-ahk-scripts-automatically-on-startup)
+
+The idea is to put a vba script in the startup folder that in turn launch the ahk script in admin mode.
+
+The script: 
+```
+Set WshShell = CreateObject("WScript.Shell" )    
+WshShell.Run """C:\Users\romai\Downloads\Scripts\dvorak.ahk""", 0 'Must quote command if it has spaces; must escape quotes   
+Set WshShell = Nothing
+```
+
+And I put it here: C:\Users\romai\Downloads\Scripts\dvorak.ahk
+
+We're now 7 weeks in, I reached a comfortable speed of 60 words per minute, 
+I'm overall much more comfortable with special characters than I ever was with the azerty keyboard.
+The 'true' switch, when I finally happened to type without thinking about the keys I type happened around the fifth week of sustained practice. 
