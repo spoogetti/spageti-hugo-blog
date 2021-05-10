@@ -2,7 +2,7 @@
 title: 'An android app to play Pac-Man'
 tags: ["Game", "Java", "Android"]
 draft: false
-date: '2021-04-24'
+date: '2021-05-10'
 ---
 
 For this week, an android application to validate our skills in java android (not kotlin).

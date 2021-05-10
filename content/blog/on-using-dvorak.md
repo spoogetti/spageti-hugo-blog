@@ -37,7 +37,7 @@ A point that I also find interesting is that my keyboard layout shows azerty so 
 I can't, forcing me to learn the position of all the keys or dig deep in my memory to remember, 
 reinforcing my memory at the same time ! 
 
-Addendum : 
+### Addendum : 
 
 Now three weeks in I'm using dvorak as my main keyboard.
 I'm still struggling but it's getting better day after day.
@@ -92,7 +92,7 @@ z::!
 
 I then use ahk to transform this script to a .exe file with the converter that's bundled with ahk.
 
-Addendum 2 : 
+### Addendum 2 : 
 
 I recently installed the dvorak keyboard on my second computer and realized that ahk provides a script that's run at OS startup. 
 An issue I stumbled upon with this solution is when using IntellijIdea for example, 
@@ -116,3 +116,23 @@ And I put it here: C:\Users\romai\Downloads\Scripts\dvorak.ahk
 We're now 7 weeks in, I reached a comfortable speed of 60 words per minute, 
 I'm overall much more comfortable with special characters than I ever was with the azerty keyboard.
 The 'true' switch, when I finally happened to type without thinking about the keys I type happened around the fifth week of sustained practice. 
+
+### Addendum 3 :
+
+While practicing Dvorak I realized that a windows default shortcut was annoying me.
+With my left pinky finger I often press both shift and control keys and 
+that switch the keyboard layout to something else, it happened very often.
+
+I found a fix in disabling completely this shortcut !
+To do so first press Windows + R and paste
+```
+rundll32 Shell32.dll,Control_RunDLL input.dll,,{C07337D3-DB2C-4D0B-9A93-B722A6C106E2}{HOTKEYS}
+```
+
+It opens a modal and in this modal you want to modify the lines 
+which shows some obscure unused shortcut and obtain a result like follow (with none at the end of each lines):
+
+![optimal keyboard shortcuts](/images/keyboard_switching_shortcuts.png)
+
+We're now 10 weeks in, I'm still at a comfortable speed of 60 words per minute,
+I feel like I can clear more difficult patterns at my overall speed, but I reached a plateau, it'll now take a lot of time to go much further beyond.
