@@ -95,5 +95,6 @@ I'm not very competitive overall, but I consider that I have pretty decent skill
 as I began practicing when I was around 12 years old.
 
 I'm in a constant quest to improve my cardio, so I began practicing long distance running at the end of 2020.
-update : my knees and feet said fu yu so I'm now switching to jumping rope.
+update : my knees and feet said fu yu, so I'm now switching to jumping rope.
+update 2 : even worse idea, I developed acute knee pain, and now I can only run very small distances before having unbearable pain
 
