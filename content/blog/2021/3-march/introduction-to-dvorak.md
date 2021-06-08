@@ -1,11 +1,11 @@
 ---
-title: 'On using dvorak'
+title: 'Introduction and tips on the Dvorak keyboard'
 tags: ["rant"]
 draft: false
 date: '2021-03-01'
 ---
 
-This week I realized that for some time I stagnated at around 65 wpm and can't go much fastest without putting a lot more efforts, 
+This week I realized that for some time I stagnated at around 65 wpm and can't go much faster without putting a lot more efforts, 
 I still need to gain some muscle memory to rapidly type special characters and uppercase letters 
 or I could use a keyboard disposition much more adapted to typing fast and more important, comfortably, 
 yes I'm going to brag about why Dvorak is a superior keyboard layout.

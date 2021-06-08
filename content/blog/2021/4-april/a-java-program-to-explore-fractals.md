@@ -9,7 +9,7 @@ This week, I unearthed a project that should never have been unearthed.
 
 ## The context of the project
 
-I produced this monstrosity in my second year of college
+I produced this monstrosity in my second year of university
 the project was here to test the java skills we acquired during the semester coupled with a bit of maths (complex numbers).
 
 The rules as I remember them were as follows: 

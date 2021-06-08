@@ -5,11 +5,11 @@ menu = "main"
 
 # About me - A small introduction 
 
-## College education
+## University education
 
 **Everything written here is also on my [linkedin](https://linkedin.com/in/romain-roubaix) profile, in a much more visual way...**
 
-I began my college formation at the university of Bordeaux with what we call in France a
+I began my higher education at the university of Bordeaux with what we call in France a
 'Technological University Diploma',
 a two-year program of maths and computer science where I grasped every
 aspect of computer science, from assembly to web dev through C++ and Ocaml.

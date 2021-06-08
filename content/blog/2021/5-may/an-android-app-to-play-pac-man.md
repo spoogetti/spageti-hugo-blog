@@ -9,7 +9,7 @@ For this week, an android application to validate our skills in java android (no
 
 ## The context of the project
 
-It was a project  that I had to complete by the end of my second year of college, 
+It was a project  that I had to complete by the end of my second year of university, 
 we had something like two months to work on it.
 
 We had a very small introduction to the language as far as I remember,
