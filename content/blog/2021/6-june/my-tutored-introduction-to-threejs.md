@@ -48,6 +48,8 @@ With my newly found physics toy I went in completely naively without prior plann
 
 To implement physics I created a second scene in parallel of the main with exactly the same objects, with dynamic behavior for the new balls objects that bounce around and static for the statues and floor. 
 
+To start the balls raining I added a button with a bouncy animation with the library tweenJs, very pleasing to use and intuitive.
+
 Once I added the bouncy balls to the main scene I created a second scene that play the role of an introduction to the project in the form of a 3D platformer.
 In this introduction scene you play the role of a small white square and jump up on brightly coloured platforms to reach the top, where my name pop from the sides and a button to access the next "main" scene appear.
 
