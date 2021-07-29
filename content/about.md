@@ -10,14 +10,14 @@ menu = "main"
 **Everything written here is also on my [linkedin](https://linkedin.com/in/romain-roubaix) profile, in a much more visual way...**
 
 I began my higher education at the university of Bordeaux with what we call in France a
-'Technological University Diploma',
-a two-year program of maths and computer science where I grasped every
-aspect of computer science, from assembly to web dev through C++ and Ocaml.
-with this you're supposed to be employable.
+'Technological University Diploma'.
+It's a two-year program of condensed maths and computer science where I grasped every
+aspect of computer science, from assembly to web dev through C++ and Ocaml with a sprinkle of networking and project management.
+It is a very renown cursus in France for it's quality and at this point you're supposed to be employable.
 
 During my second year I had the chance of participating in a sandwich course with the GFI
 company (now named [Inetum](https://gfi.world/fr-en/)).
-There I worked in a 15 people team on a huge Java Spring codebase, the clients were
+There I worked in a 15-people team on a huge Java Spring codebase, the clients were
 University Hospitals everywhere in France.
 The app we maintained was used to optimize the processes and finances of clinical researches.
 
@@ -35,7 +35,7 @@ company called [AWAM](https://www.agence-awam.fr/) in downtown Bordeaux.
 I work there as a full-stack web developer with a small team of 5 very talented colleagues.
 
 I'm a chill yet determined guy.
-I strive to become a versatile Web Developer to fulfil the projects entrusted to me.
+I strive to become a versatile Web Developer to fulfill the projects entrusted to me.
 
 I put online this blog to share to the world my meager knowledge in the form of articles about
 diverse development subjects, also to work as a memory of what I used to do.
@@ -96,5 +96,5 @@ as I began practicing when I was around 12 years old.
 
 I'm in a constant quest to improve my cardio, so I began practicing long distance running at the end of 2020.
 update : my knees and feet said fu yu, so I'm now switching to jumping rope.
-update 2 : even worse idea, I developed acute knee pain, and now I can only run very small distances before having unbearable pain
+update 2 : even worse idea, I developed what we call in France the ice wiper syndrome, and now I can only run very small distances before having unbearable pain
 
