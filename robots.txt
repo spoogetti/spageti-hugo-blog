@@ -1,2 +1,2 @@
 User-Agent: *
-Sitemap: https://spageti.dev/sitemap.xml
+Sitemap: https://blog.spageti.dev/sitemap.xml
