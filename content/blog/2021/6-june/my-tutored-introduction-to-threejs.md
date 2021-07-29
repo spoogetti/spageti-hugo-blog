@@ -1,26 +1,24 @@
 ---
 title: 'My tutored introduction to threejs'
-tags: ["3D", "Js", "ThreeJs"]
-draft: false
+tags: ["MongoDB", "Design Patterns", "Python"]
+draft: true
 date: '2021-06-04'
 ---
 
-For this week, I'm going to present the project I realized as a end of course evaluation to my threeJs introduction in class by the excellent [Denis Labaste](https://github.com/MrPoulpy), head developper of the company [Feelity](https://www.feelity.fr/).
+For this week, I'm going to present the project I realized as a end of course evaluation to my Python introduction in class by the supreme lord of OOP [Jean-Aymeric Diet](https://github.com/Jean-Aymeric), full time teacher, and one of the best there is to be taught by.
 
 ## The context of the project
 
-It was a project  that I had to complete at the beginning of my third year of university, 
-we had something like two months to work on it.
+It was a project that I had to complete at the end of my fourth year of university, 
+we had something like two months to work on it but I truly only spent the last month on it.
 
-We had three or four courses of 4 hours, completely guided to produce a small prototype with three statues that once hovered displayed a small animation.
+We had three or four courses of 4 hours, where the teacher taught us design patterns that would be useful for the project he was going to give us.
 
-![Main scene statue explosion demo](/images/three-js/main-scene.png)
+It's a wonderful idea because the syntax of python is the easiest to apprehend I ever experienced and design patters are useful for pretty much any language.
 
-In this scene we practiced mesh, texture, camera usage, shadows, shapes, importing 3D assets, instancing, 
-moving objects, raytracing to know where the mouse is pointing at...
+The indication we were given are as follow : 
 
-Even if we were encouraged to get creative we were only required to do at minimum the basic scene to get very good grades...  
-I had a lot of fun but went a little overboard with my ambitions on this project.
+
 
 ## My interpretation
 
