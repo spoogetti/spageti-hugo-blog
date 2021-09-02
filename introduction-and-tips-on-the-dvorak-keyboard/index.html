@@ -75,7 +75,7 @@ they&rsquo;re still bound to the same keys, but with the dvorak keyboard they&rs
 <p>That&rsquo;s where I found AHK, Auto Hot Key, it&rsquo;s a super tool that I use to rebind the keys to their original azerty binding when I press ctrl, alt or a combination of both including the shift key.</p>
 <p>You can download ahk <a href=https://www.autohotkey.com/>here</a>.</p>
 <p>Next is the script I use to rebind the keys (dvorak.ahk) :</p>
-<pre><code>#If GetKeyState(&quot;LCtrl&quot;) || GetKeyState(&quot;RCtrl&quot;) || GetKeyState(&quot;LAlt&quot;) || GetKeyState(&quot;Ralt&quot;) || GetKeyState(&quot;LWin&quot;) || GetKeyState(&quot;RWin&quot;)
+<pre tabindex=0><code>#If GetKeyState(&quot;LCtrl&quot;) || GetKeyState(&quot;RCtrl&quot;) || GetKeyState(&quot;LAlt&quot;) || GetKeyState(&quot;Ralt&quot;) || GetKeyState(&quot;LWin&quot;) || GetKeyState(&quot;RWin&quot;)
 
 `;::a
 ,::z
@@ -121,7 +121,7 @@ I found the solution here:<br>
 <a href=https://stackoverflow.com/questions/41723490/how-to-build-ahk-scripts-automatically-on-startup>StackOverflow link</a></p>
 <p>The idea is to put a vba script in the startup folder that in turn launch the ahk script in admin mode.</p>
 <p>The script:</p>
-<pre><code>Set WshShell = CreateObject(&quot;WScript.Shell&quot; )    
+<pre tabindex=0><code>Set WshShell = CreateObject(&quot;WScript.Shell&quot; )    
 WshShell.Run &quot;&quot;&quot;C:\Users\romai\Downloads\Scripts\dvorak.ahk&quot;&quot;&quot;, 0 'Must quote command if it has spaces; must escape quotes   
 Set WshShell = Nothing
 </code></pre><p>And I put it here: C:\Users\romai\Downloads\Scripts\dvorak.ahk</p>
@@ -134,7 +134,7 @@ With my left pinky finger I often press both shift and control keys and
 that switch the keyboard layout to something else, it happened very often.</p>
 <p>I found a fix in disabling completely this shortcut !
 To do so first press Windows + R and paste</p>
-<pre><code>rundll32 Shell32.dll,Control_RunDLL input.dll,,{C07337D3-DB2C-4D0B-9A93-B722A6C106E2}{HOTKEYS}
+<pre tabindex=0><code>rundll32 Shell32.dll,Control_RunDLL input.dll,,{C07337D3-DB2C-4D0B-9A93-B722A6C106E2}{HOTKEYS}
 </code></pre><p>It opens a modal and in this modal you want to modify the lines
 which shows some obscure unused shortcut and obtain a result like follow (with none at the end of each lines):</p>
 <p><img src=/images/keyboard_switching_shortcuts.png alt="optimal keyboard shortcuts"></p>
