@@ -1,0 +1,117 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>Awesome linters for vueJS and CakePHP - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm.">
+<meta property="og:image" content>
+<meta property="og:title" content="Awesome linters for vueJS and CakePHP">
+<meta property="og:description" content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/hugo-content/blog/2021/1-january/awesome-linters-for-vuejs-and-cakephp/"><meta property="article:section" content="hugo-content">
+<meta property="article:published_time" content="2021-01-20T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-01-20T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="Awesome linters for vueJS and CakePHP">
+<meta name=twitter:description content="Recently my company ran a campaign on best practices.
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.
+In my quest to improve the quality of my code I stumbled upon magical tools called linters, I already used some before in Java projects but never on PHP or VueJS.
+Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm.">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>Awesome linters for vueJS and CakePHP</h1>
+<div class=meta>Posted on Jan 20, 2021</div>
+</div>
+<section class=body>
+<p>Recently my company ran a campaign on best practices.<br>
+One of the main focuses were uniformization of the codebase (naming conventions) and focus on code re-usability.</p>
+<p>In my quest to improve the quality of my code I stumbled upon magical tools called linters,
+I already used some before in Java projects but never on PHP or VueJS.</p>
+<p>Note that most of this tutorial is only useful for people who use PHP (cakePHP or other) and VueJs with JetBrains&rsquo;s PHPStorm.</p>
+<p>Please excuse the lack of explanation, I provide the links where I found the commands if you&rsquo;re curious about how a certain command work.</p>
+<hr>
+<h2 id=for-php>For php</h2>
+<p><a href=https://github.com/Dealerdirect/phpcodesniffer-composer-installer>PHP code sniffer</a></p>
+<p>Installation instructions (tldr. from the documentation above):<br>
+<code>composer require --dev dealerdirect/phpcodesniffer-composer-installer</code></p>
+<p>This linter shows every error or warnings without doing much more.
+The next command offer the possibility to automatically fix some syntax issues like useless white spaces.<br>
+<code>vendor/bin/phpcs(.bat if on Windows) --colors -p -s --standard=CakePHP /path/to/code/ (src in my case)</code></p>
+<p><a href=https://github.com/squizlabs/PHP_CodeSniffer/wiki/Fixing-Errors-Automatically>Link to get more info about the syntax fixer</a>
+<code>vendor\bin\phpcbf(.bat) src</code><br>
+-> Simple yet powerful command to fix everything (except adding comments, phpcbf is a magician, not a writter)</p>
+<p><strong>PSR-1 and PSR-2</strong><br>
+<a href=https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md>PSR-1 is a basic syntax coding standard for PHP</a>
+<a href=https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md>PSR-2 offers more advanced syntax coding standard for PHP</a></p>
+<hr>
+<h2 id=for-vuejs>For VueJS</h2>
+<p>Installation instructions:<br>
+<code>npm install --save-dev eslint eslint-plugin-vue</code><br>
+This command allow to run the following command:<br>
+<code>eslint --ext .js,.vue js</code> (the last parameter &lsquo;js&rsquo; is the folder you want to run your linter on, this file contains all of my vue files in my project)
+Her role is to highlight all the problems in the project.<br>
+Plus you can add &ndash;fix to fix most of the syntax problems listed ! (it fixed indentation in a bad way in my project, so I wouldn&rsquo;t really recommend it)</p>
+<p>A tip on their documentation hint that if you install the following component, a npm script is automatically added, this script is called lint (npm run lint),
+it does exactly the same thing as the command above.</p>
+<p>It may be slightly more practical as you don&rsquo;t have to be digging in your projects folders to find your vue files and run the command above on them.<br>
+<a href=https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-eslint>Infos about the CLI plugin for eslint</a></p>
+<p><a href=https://eslint.vuejs.org/user-guide/#installation>And more infos about the installation process</a></p>
+<p>With the following .eslintrc.js file at the root of the project (I&rsquo;m using vueJS 2)</p>
+<h3 id=eslintrcjs>.eslintrc.js</h3>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-fallback data-lang=fallback>module.exports = {
+    extends: [
+        // add more generic rulesets here, such as:
+        &#39;eslint:recommended&#39;,
+        &#39;plugin:vue/essential&#39;,
+        &#39;plugin:vue/strongly-recommended&#39;,
+        &#39;plugin:vue/recommended&#39;,
+    ],
+    rules: {
+        // override/add rules settings here, such as:
+        // &#39;vue/no-unused-vars&#39;: &#39;error&#39;
+    }
+}
+</code></pre></div><p>With the setup of the IDE it makes a pretty good combination :
+<a href=https://www.jetbrains.com/help/idea/eslint.html>JetBrain&rsquo;s PHPStorm installation process for eslint</a></p>
+<p><img src=/images/eslint-phpstorm-settings.png alt="eslint phpstorm settings"></p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/php>php</a></li>
+<li><a href=/tags/cakephp>cakephp</a></li>
+<li><a href=/tags/vue>vue</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>

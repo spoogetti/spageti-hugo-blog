@@ -1,0 +1,155 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>An android app to play Pac-Man - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="For this week, an android application to validate our skills in java android (not kotlin).
+The context of the project It was a project that I had to complete by the end of my second year of university, we had something like two months to work on it.
+We had a very small introduction to the language as far as I remember, and we were expected to figure out the rest by ourselves.">
+<meta property="og:image" content>
+<meta property="og:title" content="An android app to play Pac-Man">
+<meta property="og:description" content="For this week, an android application to validate our skills in java android (not kotlin).
+The context of the project It was a project that I had to complete by the end of my second year of university, we had something like two months to work on it.
+We had a very small introduction to the language as far as I remember, and we were expected to figure out the rest by ourselves.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/hugo-content/blog/2021/5-may/an-android-app-to-play-pac-man/"><meta property="article:section" content="hugo-content">
+<meta property="article:published_time" content="2021-05-10T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-05-10T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="An android app to play Pac-Man">
+<meta name=twitter:description content="For this week, an android application to validate our skills in java android (not kotlin).
+The context of the project It was a project that I had to complete by the end of my second year of university, we had something like two months to work on it.
+We had a very small introduction to the language as far as I remember, and we were expected to figure out the rest by ourselves.">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>An android app to play Pac-Man</h1>
+<div class=meta>Posted on May 10, 2021</div>
+</div>
+<section class=body>
+<p>For this week, an android application to validate our skills in java android (not kotlin).</p>
+<h2 id=the-context-of-the-project>The context of the project</h2>
+<p>It was a project that I had to complete by the end of my second year of university,
+we had something like two months to work on it.</p>
+<p>We had a very small introduction to the language as far as I remember,
+and we were expected to figure out the rest by ourselves.</p>
+<p>That&rsquo;s why the rules of the project were pretty well-defined in order to guide us.</p>
+<p>We had the choice of the project we could do, each of a different level of dificulty, the pac-man being the hardest.
+The other two were :</p>
+<ul>
+<li>a falling bricks game (not like tetris),
+there were blocks of four different colors and when you clicked on one,
+all the others of the same color that were connected disappeared too,
+and you had to clear the whole screen.</li>
+<li>the second I don&rsquo;t remember sorry ¯\_(ツ)_/¯</li>
+</ul>
+<p>I had a lot of fun and ambitions on this project but ended up wanting too many functionalities,
+producing an unmaintainable and lacking on the design part of the project.</p>
+<p>I remember being pretty jealous of my colleagues that managed to make pretty apps.</p>
+<h2 id=the-instructions-and-my-interpretations>The instructions and my interpretations</h2>
+<p>The instructions were composed of three main parts with initial restrictions.
+The main restriction was to not use webviews,
+allowing the use of webviews would&rsquo;ve meant that we could do our project in javascript, host it and simply show it in our app, clearly not the objective.</p>
+<p>The project must&rsquo;ve been composed of :</p>
+<ul>
+<li>a main activity for the game</li>
+<li>a class for the pac-man</li>
+<li>a generic class for the ghosts</li>
+<li>many classes for the ghosts with different behaviors</li>
+</ul>
+<h3 id=first-step--game-grid>First step : game grid</h3>
+<p>For the first big step we had to implement de game grid,
+the levels had to be stored in text files with a structure like so :</p>
+<p>6,19<br>
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5<br>
+5,6,6,6,6,6,6,6,6,6,6,4,6,6,6,6,6,6,5<br>
+5,6,5,5,5,5,6,5,5,6,5,5,5,5,6,6,5,6,5<br>
+5,2,6,5,5,6,6,5,5,6,5,5,5,5,6,5,5,6,5<br>
+5,1,6,6,6,6,6,6,6,6,6,6,6,6,6,6,3,6,5<br>
+5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5</p>
+<p>Representing the following in-game level :</p>
+<p><img src=/images/android-pacman/level-one.png alt=level-one></p>
+<p>(That&rsquo;s the final in-game rendering, not very pretty isn&rsquo;t it)</p>
+<p>With our gridView, each cell containing an ImageView, an arraylist to contain the sprites (game assets),
+and an adapter to make the link between each element.</p>
+<p>The first step was planned to help us to understand how to structure our levels and create the game &lsquo;area&rsquo;.</p>
+<h3 id=second-step--moving-the-pac-man>Second step : moving the pac-man</h3>
+<p>For this step we implement most of the game mechanics, four buttons to move the pac-man,
+the pac-man eats the pac-gums while moving and prevent the pac-man to go through walls.</p>
+<p>There was a small subtlety here, if the player press the button to turn before being able to, we had to register the input and make the player turn when able too.</p>
+<p>Nothing too hard here.</p>
+<h3 id=third-step--the-scary-ghosts>Third step : the scary ghosts</h3>
+<p>At first, we had to implement the ghost with random movements.
+All ghosts had to be in their own thread using the Handler and runnable classes.</p>
+<p>Then we had to modify the behaviors of the ghosts to be a little more challenging.</p>
+<p>I ended up implementing three different IAs :</p>
+<ul>
+<li>The blue ghost wander aimlessly, not very different from the default one</li>
+<li>The yellow one kept going forward until hitting a wall, turning right and continuing so</li>
+<li>The red one was a beast, he follows pac-man through an optimal route determined with an A* algorithm by the famous Djikstra</li>
+</ul>
+<p>The first two one are pretty dumb, but I was proud of the red one, it was the first time I implemented A* and always wanted to do it.</p>
+<h3 id=fourth-step--the-interactions-between-the-pac-and-the-ghosts>Fourth step : the interactions between the pac and the ghosts</h3>
+<p>This part was simply to add the win/lose mechanics when the pac is over a ghost making sure the game doesn&rsquo;t end when two ghosts are over each other.</p>
+<p>I actually remember strugling on this part to make sure one of the ghosts doesn&rsquo;t get deleted when two ghosts are on the same square.
+I&rsquo;m pretty sure that if three ghosts are overlapping each other in the current app one will disappear,
+I was so done with this app at this point,
+completely burnt out after the A* implementation and my colleages doing dumb but shiny apps.</p>
+<h3 id=fifth-step--the-final-game-mechanics>Fifth step : the final game mechanics</h3>
+<p>Implementing score, speed increasing, many levels, a screen to show the best scores and anything to make the app playable&mldr;</p>
+<p>Pretty easy step.</p>
+<h3 id=sixth-step--bonus>Sixth step : Bonus</h3>
+<ul>
+<li>Phone orientation : not implemented, the phone orientation is stuck in portrait mode because I never managed to make the grid view responsive,
+nor anything else, now with my web developer knowledge everything makes so much more sense.</li>
+<li>language : only english is available</li>
+<li>menu : low effort design, couldn&rsquo;t provide much more at the time</li>
+<li>music : actually found a decent soundtrack that I had obtained with a humble bundle of game assets,
+there is a different music when winning, losing and in the menu.</li>
+</ul>
+<p>And voilà ! Some screenshots of the app :</p>
+<h4 id=the-main-menu>The main menu</h4>
+<p><img src=/images/android-pacman/main-menu.png alt=main-menu></p>
+<h4 id=the-highscore-screen>The highscore screen</h4>
+<p><img src=/images/android-pacman/highscore-screen.png alt=highscore-screen></p>
+<h4 id=in-game-screen>In-game screen</h4>
+<p><img src=/images/android-pacman/in-game-screen.png alt=in-game-screen></p>
+<h4 id=win-lose-screen>Win-lose screen</h4>
+<p><img src=/images/android-pacman/win-lose-screen.png alt=win-lose-screen></p>
+<h2 id=what-i-did-to-make-it-work>What I did to make it work</h2>
+<p>I installed Android studio and simply opened the project and that&rsquo;s it !</p>
+<p>The full project is accessible <a href=https://github.com/spoogetti/ProjetPacManS4-Android>here</a>.</p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/game>Game</a></li>
+<li><a href=/tags/java>Java</a></li>
+<li><a href=/tags/android>Android</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>

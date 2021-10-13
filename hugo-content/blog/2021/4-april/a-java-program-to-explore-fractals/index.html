@@ -1,0 +1,110 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>A java program to explore fractals - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="This week, I unearthed a project that should never have been unearthed.
+The context of the project I produced this monstrosity in my second year of university the project was here to test the java skills we acquired during the semester coupled with a bit of maths (complex numbers).
+The rules as I remember them were as follows:
+ Create a java program implementing the MVC design pattern It should be able to accurately display 3 different types of fractals The graphical library used should be either javaFX or Swing There was a strong incentive that if we didn&rsquo;t test our code our marks would greatly suffer They also threatened that if any plagiarized code was found we would be publicly shamed, and our marks halved  We had the choice of the graphical library, javaFX is more recent and globally more used than swing which was already deprecated when I developed this &lsquo;fractal explorer&rsquo;.">
+<meta property="og:image" content>
+<meta property="og:title" content="A java program to explore fractals">
+<meta property="og:description" content="This week, I unearthed a project that should never have been unearthed.
+The context of the project I produced this monstrosity in my second year of university the project was here to test the java skills we acquired during the semester coupled with a bit of maths (complex numbers).
+The rules as I remember them were as follows:
+ Create a java program implementing the MVC design pattern It should be able to accurately display 3 different types of fractals The graphical library used should be either javaFX or Swing There was a strong incentive that if we didn&rsquo;t test our code our marks would greatly suffer They also threatened that if any plagiarized code was found we would be publicly shamed, and our marks halved  We had the choice of the graphical library, javaFX is more recent and globally more used than swing which was already deprecated when I developed this &lsquo;fractal explorer&rsquo;.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/hugo-content/blog/2021/4-april/a-java-program-to-explore-fractals/"><meta property="article:section" content="hugo-content">
+<meta property="article:published_time" content="2021-04-24T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-04-24T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="A java program to explore fractals">
+<meta name=twitter:description content="This week, I unearthed a project that should never have been unearthed.
+The context of the project I produced this monstrosity in my second year of university the project was here to test the java skills we acquired during the semester coupled with a bit of maths (complex numbers).
+The rules as I remember them were as follows:
+ Create a java program implementing the MVC design pattern It should be able to accurately display 3 different types of fractals The graphical library used should be either javaFX or Swing There was a strong incentive that if we didn&rsquo;t test our code our marks would greatly suffer They also threatened that if any plagiarized code was found we would be publicly shamed, and our marks halved  We had the choice of the graphical library, javaFX is more recent and globally more used than swing which was already deprecated when I developed this &lsquo;fractal explorer&rsquo;.">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>A java program to explore fractals</h1>
+<div class=meta>Posted on Apr 24, 2021</div>
+</div>
+<section class=body>
+<p>This week, I unearthed a project that should never have been unearthed.</p>
+<h2 id=the-context-of-the-project>The context of the project</h2>
+<p>I produced this monstrosity in my second year of university
+the project was here to test the java skills we acquired during the semester coupled with a bit of maths (complex numbers).</p>
+<p>The rules as I remember them were as follows:</p>
+<ul>
+<li>Create a java program implementing the MVC design pattern</li>
+<li>It should be able to accurately display 3 different types of fractals</li>
+<li>The graphical library used should be either javaFX or Swing</li>
+<li>There was a strong incentive that if we didn&rsquo;t test our code our marks would greatly suffer</li>
+<li>They also threatened that if any plagiarized code was found we would be publicly shamed, and our marks halved</li>
+</ul>
+<p>We had the choice of the graphical library, javaFX is more recent and globally more used than swing which was already deprecated when I developed this &lsquo;fractal explorer&rsquo;.
+Nonetheless, I chose Swing because I liked the challenge,
+and those who used javaFX had to provide the added functionality to make a projection of the fractal on a 3D sphere, meh, much more work for not much more results.</p>
+<p>I did this project in duo with Romain Champlon, I don&rsquo;t remember very well how we shared the work.</p>
+<p>Processing fractals in java is a terrible idea performance and precision wise. We had no formation on the subject of fractals,
+nor how they were built.</p>
+<p>We had to figure out everything by ourselves after basic formation on the MVC pattern and complex numbers.</p>
+<h2 id=the-final-project>The final project</h2>
+<p>I remember struggling a lot implementing the first fractal and being the sole programmer
+to have chosen Swing as graphical library, all my friends focused on performance, some of them even held contest over who could run the fastest render of the mandelbrot fractal.</p>
+<p>JavaFX is actually a lot nicer to use and much nicer to see but in my stubbornness I kept going with ugly old-ass swing.</p>
+<p>Here is the result :
+<img src=/images/fractal-explorer/main-menu-mandelbrot.png alt="Main screen"></p>
+<p>As you can see It&rsquo;s not pretty.
+When I unearthed the project I worked on it a bit to see what I could improve
+with my experience with web MVC pattern.
+I realized that I could have made things much simpler on how I handled the interface.</p>
+<p>I could have done so much more but once the project reached a certain size,
+I made things so tightly coupled that it became a nightmare to implement anything new
+or come back on old things leading to a burnout and a general disinterest in the project&mldr;</p>
+<p>Of the three fractals I chose were Mandelbrot as seen on the picture above, Newton&rsquo;s as seen on the next picture :</p>
+<p><img src=/images/fractal-explorer/newton-fractal.png alt="Newton&rsquo;s fractal"></p>
+<p>I don&rsquo;t remember having so big black zone on the rendition when I published the final version of the project to my teachers, it seems like there is a bug somewhere.
+This one require a lot more efforts to implement than the mandelbrot set.</p>
+<p>The last one I decided to implement was Pythagoras' fractal :</p>
+<p><img src=/images/fractal-explorer/pythagoras-fractal.png alt="Pythagoras' fractal"></p>
+<p>This one was pretty easy and fun to implement, without any complex number involved, not that it matters anyway.</p>
+<h2 id=what-i-did-to-make-it-work>What I did to make it work</h2>
+<p>I installed the Java JDK 16 and simply opened the project in Intellij Idea and that&rsquo;s it !</p>
+<p>Swing comes bundled in the JDK (Java Development Kit) and little to no configuration is necessary to make it run.</p>
+<p>The full project is accessible <a href=https://github.com/spoogetti/projetFractalesS3-Java>here</a>.</p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/fractals>Fractals</a></li>
+<li><a href=/tags/swing>Swing</a></li>
+<li><a href=/tags/java>Java</a></li>
+<li><a href=/tags/complex-numbers>Complex Numbers</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>

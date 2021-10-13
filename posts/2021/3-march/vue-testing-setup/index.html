@@ -1,0 +1,128 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>Vue testing setup - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="In this article I&rsquo;ll try to explain how I set up my vue testing env with NPM, Jest and Babel.
+most of it is taken from VueSchool, coupled with my personal understanding and tools.
+First install all the packages :
+&#34;@jest/globals&#34;: &#34;^26.6.2&#34;, &#34;@vue/test-utils&#34;: &#34;^1.1.3&#34;, &#34;jest&#34;: &#34;^26.6.3&#34;, &#34;jest-serializer-vue&#34;: &#34;^2.0.2&#34;, &#34;vue-jest&#34;: &#34;^3.0.7&#34;, With the npm install command :
+npm install vue-template-compiler @jest/globals @vue/test-utils jest jest-serializer-vue vue-jest
+After installing the proper dependencies, we have to create the proper config and scripts to execute our tests, three files are required for this : All three should be located at the root of your project">
+<meta property="og:image" content>
+<meta property="og:title" content="Vue testing setup">
+<meta property="og:description" content="In this article I&rsquo;ll try to explain how I set up my vue testing env with NPM, Jest and Babel.
+most of it is taken from VueSchool, coupled with my personal understanding and tools.
+First install all the packages :
+&#34;@jest/globals&#34;: &#34;^26.6.2&#34;, &#34;@vue/test-utils&#34;: &#34;^1.1.3&#34;, &#34;jest&#34;: &#34;^26.6.3&#34;, &#34;jest-serializer-vue&#34;: &#34;^2.0.2&#34;, &#34;vue-jest&#34;: &#34;^3.0.7&#34;, With the npm install command :
+npm install vue-template-compiler @jest/globals @vue/test-utils jest jest-serializer-vue vue-jest
+After installing the proper dependencies, we have to create the proper config and scripts to execute our tests, three files are required for this : All three should be located at the root of your project">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/posts/2021/3-march/vue-testing-setup/"><meta property="article:section" content="posts">
+<meta property="article:published_time" content="2021-03-06T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-03-06T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="Vue testing setup">
+<meta name=twitter:description content="In this article I&rsquo;ll try to explain how I set up my vue testing env with NPM, Jest and Babel.
+most of it is taken from VueSchool, coupled with my personal understanding and tools.
+First install all the packages :
+&#34;@jest/globals&#34;: &#34;^26.6.2&#34;, &#34;@vue/test-utils&#34;: &#34;^1.1.3&#34;, &#34;jest&#34;: &#34;^26.6.3&#34;, &#34;jest-serializer-vue&#34;: &#34;^2.0.2&#34;, &#34;vue-jest&#34;: &#34;^3.0.7&#34;, With the npm install command :
+npm install vue-template-compiler @jest/globals @vue/test-utils jest jest-serializer-vue vue-jest
+After installing the proper dependencies, we have to create the proper config and scripts to execute our tests, three files are required for this : All three should be located at the root of your project">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>Vue testing setup</h1>
+<div class=meta>Posted on Mar 6, 2021</div>
+</div>
+<section class=body>
+<p>In this article I&rsquo;ll try to explain how I set up my vue testing env with NPM, Jest and Babel.</p>
+<p>most of it is taken from <a href=https://vueschool.io/lessons/installing-vue-test-utils>VueSchool</a>, coupled with my personal understanding and tools.</p>
+<p>First install all the packages :</p>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-fallback data-lang=fallback>&#34;@jest/globals&#34;: &#34;^26.6.2&#34;,
+&#34;@vue/test-utils&#34;: &#34;^1.1.3&#34;,
+&#34;jest&#34;: &#34;^26.6.3&#34;,
+&#34;jest-serializer-vue&#34;: &#34;^2.0.2&#34;,
+&#34;vue-jest&#34;: &#34;^3.0.7&#34;,
+</code></pre></div><p>With the npm install command :<br>
+<code>npm install vue-template-compiler @jest/globals @vue/test-utils jest jest-serializer-vue vue-jest</code></p>
+<p>After installing the proper dependencies, we have to create the proper config and scripts to execute our tests, three files are required for this :
+All three should be located at the root of your project</p>
+<h1 id=the-config-for-babel>The config for babel</h1>
+<p>Babel ensures that all the modern js is correctly interpreted, without babel no &ldquo;import {} from &lsquo;test.js&rsquo;&rdquo; for example.</p>
+<h2 id=babelconfigjs>babel.config.js</h2>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-fallback data-lang=fallback>module.exports = {
+    presets: [
+        [
+            &#39;@babel/preset-env&#39;,
+        ],
+    ],
+};
+</code></pre></div><h1 id=the-config-for-jest-the-actual-testing-framework>The config for Jest, the actual testing framework</h1>
+<p>Jest is the one that&rsquo;ll perform the tests,
+he figures out a lot of things by himself, but we still have to tell him were to find them.</p>
+<p>The file looks like this :</p>
+<h2 id=jestconfigjs>jest.config.js</h2>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-fallback data-lang=fallback>module.exports = {
+  verbose: true,
+  roots: [&#34;&lt;rootDir&gt;/src/&#34;, &#34;&lt;rootDir&gt;/specs/&#34;],
+  moduleFileExtensions: [&#39;js&#39;, &#39;vue&#39;],
+  moduleNameMapper: {
+    &#39;^@/(.*)$&#39;: &#39;&lt;rootDir&gt;/src/$1&#39;,
+  },
+  transform: {
+    &#34;^.+\\.js$&#34;: &#34;babel-jest&#34;,
+    &#34;^.+\\.vue$&#34;: &#34;vue-jest&#34;,
+  },
+  snapshotSerializers: [
+    &#34;&lt;rootDir&gt;/node_modules/jest-serializer-vue&#34;
+  ]
+}
+</code></pre></div><p>Two parts are important here :</p>
+<ol>
+<li><em>roots</em> is where Jest should search for his tests, by convention you should have a directory containing
+all your tests with a name like &lsquo;specs&rsquo; (short for specifications) or tests.</li>
+<li><em>transform</em> is where we tell to Jest which interpreter to use depending on the extension of the file, because js files use modern js and vue files use vue (could have guessed this one)</li>
+</ol>
+<h1 id=the-test-script>The test script</h1>
+<p>To launch your script you can add a script entry in your package.json, you have one if you use npm.</p>
+<h2 id=packagejson>package.json</h2>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-fallback data-lang=fallback>&#34;scripts&#34;: {
+    ...,
+    &#34;test&#34;: &#34;jest --watchAll&#34;,
+    ...,
+},
+</code></pre></div><p>The option &ndash;watchAll is to restart the tests at every change.</p>
+<p>Now you should be good to go !</p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/vue>vue</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>

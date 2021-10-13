@@ -1,0 +1,153 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>Setting up a hugo blog with google domains - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="In this article I&rsquo;ll try to detail how I set up the blog you&rsquo;re reading.
+First thing I did was to register spageti.dev on google domains.
+It cost me a grand total of 12 euros for a year which is quite expensive but I really wanted this url. 😁
+Actually registering the domain should be the last thing you do, but I felt like it would motivate me to put online something under the address.">
+<meta property="og:image" content>
+<meta property="og:title" content="Setting up a hugo blog with google domains">
+<meta property="og:description" content="In this article I&rsquo;ll try to detail how I set up the blog you&rsquo;re reading.
+First thing I did was to register spageti.dev on google domains.
+It cost me a grand total of 12 euros for a year which is quite expensive but I really wanted this url. 😁
+Actually registering the domain should be the last thing you do, but I felt like it would motivate me to put online something under the address.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/posts/2021/3-march/setting-up-a-hugo-blog-with-google-domains/"><meta property="article:section" content="posts">
+<meta property="article:published_time" content="2021-03-21T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-03-21T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="Setting up a hugo blog with google domains">
+<meta name=twitter:description content="In this article I&rsquo;ll try to detail how I set up the blog you&rsquo;re reading.
+First thing I did was to register spageti.dev on google domains.
+It cost me a grand total of 12 euros for a year which is quite expensive but I really wanted this url. 😁
+Actually registering the domain should be the last thing you do, but I felt like it would motivate me to put online something under the address.">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>Setting up a hugo blog with google domains</h1>
+<div class=meta>Posted on Mar 21, 2021</div>
+</div>
+<section class=body>
+<p>In this article I&rsquo;ll try to detail how I set up the blog you&rsquo;re reading.</p>
+<p>First thing I did was to register spageti.dev on <a href=https://domains.google/>google domains</a>.<br>
+It cost me a grand total of 12 euros for a year which is quite expensive but I really wanted this url. 😁<br>
+Actually registering the domain should be the last thing you do,
+but I felt like it would motivate me to put online something under the address.</p>
+<p>Next I found the <a href=https://bearblog.dev/>bear blog template</a> which is originally a BaaS (Blog as a service) fully online and centralized.<br>
+I did like the simplicity he offered but all the work is done for you which removes quite a bit of fun, control over style and overall code improvement possibilities.</p>
+<p>That&rsquo;s where the <a href=https://github.com/janraasch/hugo-bearblog/>hugo version</a> of the bear template comes in,
+made by <a href=https://www.janraasch.com/>Jan Raasch</a>.
+It&rsquo;s a version that you have complete control over with light and dark theme
+and let you deploy your own version of the website.</p>
+<p>To install you first need to install the hugo CLI :
+advanced instructions are available <a href=https://gohugo.io/getting-started/installing/>here</a>.</p>
+<p>If you&rsquo;re on Windows like me, you&rsquo;ll want to install hugo through chocolatey :</p>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-shell data-lang=shell>choco install hugo-extended -confirm
+</code></pre></div><p>Or scoop :</p>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-shell data-lang=shell>scoop install hugo-extended
+</code></pre></div><p>Note : if you don&rsquo;t have chocolatey you can follow the instructions <a href=https://chocolatey.org/install>here</a>,
+the installation consists of a single command to run in admin mode in your powershell terminal.<br>
+Note 2 : I installed the extended version but it won&rsquo;t be necessary for the bear blog template,
+of what I understood, the extended version is used to compile SASS.</p>
+<p>Next is the download of the theme on your machine.<br>
+You can do so with the following commands :</p>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-shell data-lang=shell>hugo new site &lt;name of your site&gt;    
+cd &lt;name of your site&gt; 
+git init
+git submodule add https://github.com/janraasch/hugo-bearblog.git themes/hugo-bearblog
+</code></pre></div><p>Now go in the theme folder and copy the content of the folder to replace the content of the base template,
+most importantly the toml file, the content&rsquo;s folder file architecture of the and static folder.</p>
+<p>It should work out of the box but additional configuration instructions are available <a href=https://github.com/janraasch/hugo-bearblog/>here</a></p>
+<p>You can add blog posts with the following commands :<br>
+<code>shell hugo new posts/&lt;name of the post>.md</code></p>
+<p>Next is the deployment through github pages.</p>
+<ul>
+<li>Create a file .nojekyll at the root of your repo, otherwise github will deploy with the default jekyll config.</li>
+<li>Create a CNAME (no extension) file in the static directory containing the name of your site (spageti.dev in my case).</li>
+<li>Create a &lsquo;.github&rsquo; folder containing a &lsquo;workflows&rsquo; folder himself containing a &lsquo;gh-pages.yml&rsquo; file with the following code, no modifications are necessary :</li>
+</ul>
+<div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-yaml data-lang=yaml><span style=color:#f92672>name</span>: <span style=color:#ae81ff>github pages</span>
+
+<span style=color:#f92672>on</span>:
+  <span style=color:#f92672>push</span>:
+    <span style=color:#f92672>branches</span>:
+      - <span style=color:#ae81ff>master </span> <span style=color:#75715e># Set a branch to deploy</span>
+
+<span style=color:#f92672>jobs</span>:
+  <span style=color:#f92672>deploy</span>:
+    <span style=color:#f92672>runs-on</span>: <span style=color:#ae81ff>ubuntu-18.04</span>
+    <span style=color:#f92672>steps</span>:
+      - <span style=color:#f92672>uses</span>: <span style=color:#ae81ff>actions/checkout@v2</span>
+        <span style=color:#f92672>with</span>:
+          <span style=color:#f92672>submodules</span>: <span style=color:#66d9ef>true</span>  <span style=color:#75715e># Fetch Hugo themes (true OR recursive)</span>
+          <span style=color:#f92672>fetch-depth</span>: <span style=color:#ae81ff>0</span>    <span style=color:#75715e># Fetch all history for .GitInfo and .Lastmod</span>
+
+      - <span style=color:#f92672>name</span>: <span style=color:#ae81ff>Setup Hugo</span>
+        <span style=color:#f92672>uses</span>: <span style=color:#ae81ff>peaceiris/actions-hugo@v2</span>
+        <span style=color:#f92672>with</span>:
+          <span style=color:#f92672>hugo-version</span>: <span style=color:#e6db74>&#39;latest&#39;</span>
+          <span style=color:#75715e># extended: true</span>
+
+      - <span style=color:#f92672>name</span>: <span style=color:#ae81ff>Build</span>
+        <span style=color:#f92672>run</span>: <span style=color:#ae81ff>hugo --minify</span>
+
+      - <span style=color:#f92672>name</span>: <span style=color:#ae81ff>Deploy</span>
+        <span style=color:#f92672>uses</span>: <span style=color:#ae81ff>peaceiris/actions-gh-pages@v3</span>
+        <span style=color:#f92672>with</span>:
+          <span style=color:#f92672>github_token</span>: <span style=color:#ae81ff>${{ secrets.GITHUB_TOKEN }}</span>
+          <span style=color:#f92672>publish_dir</span>: <span style=color:#ae81ff>./public</span>
+</code></pre></div><ul>
+<li>Create a github repo and push your website to the master branch.</li>
+<li>Go to the settings and scroll to the Github Pages section and set the deployed branch to gh-pages.</li>
+</ul>
+<p><img src=/images/gh-pages-config.png alt="gh-pages config"></p>
+<ul>
+<li>Next is the dns config, go to <a href=https://domains.google.com>google domains</a>,
+then go to DNS on the left menu and scroll to the bottom of the page, there you should see a personalised resources section,
+you have to plug in the IP address of gh-pages, like so :</li>
+</ul>
+<p><img src=/images/google-dns-config.png alt="google dns config"></p>
+<p>I added a www redirection to make sure that when someone types <a href=http://www.spageti.dev>www.spageti.dev</a> he&rsquo;s redirected correctly to spageti.dev</p>
+<p>Now you only have to wait for the changes to take effect all over the world, it should take at most 48 hours.
+Once github detect the SSL can be enforced, you can tick the checkbox in the gh-pages config.</p>
+<p>And congratulations, your site is online and redeployed at every push !</p>
+<p>Additionnal advise :<br>
+As said earlier, with this self deployed blog you have complete control over style.<br>
+That&rsquo;s why I made the dark mode the default, and the light mode pops in when specified in the user browser preferences.
+You only need to change a single line of css to do so in themes/hugo-bearblog/layouts/partials/style.html :<br>
+From <code>@media (prefers-color-scheme: dark) {</code><br>
+To <code>@media (prefers-color-scheme: light) {</code></p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/rant>rant</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>

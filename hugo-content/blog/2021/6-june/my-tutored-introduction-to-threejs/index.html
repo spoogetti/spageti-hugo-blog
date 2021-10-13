@@ -1,0 +1,104 @@
+<!doctype html><html><head>
+<meta charset=utf-8>
+<meta http-equiv=x-ua-compatible content="IE=edge"><title>My tutored introduction to threejs - 🍝 Spageti.dev 🍝</title><meta name=viewport content="width=device-width,initial-scale=1">
+<meta name=description content="For this week, I&rsquo;m going to present the project I realized as a end of course evaluation to my threeJs introduction in class by the excellent Denis Labaste, head developper of the company Feelity.
+The context of the project It was a project that I had to complete at the beginning of my third year of university, we had something like two months to work on it.
+We had three or four courses of 4 hours, completely guided to produce a small prototype with three statues that once hovered displayed a small animation.">
+<meta property="og:image" content>
+<meta property="og:title" content="My tutored introduction to threejs">
+<meta property="og:description" content="For this week, I&rsquo;m going to present the project I realized as a end of course evaluation to my threeJs introduction in class by the excellent Denis Labaste, head developper of the company Feelity.
+The context of the project It was a project that I had to complete at the beginning of my third year of university, we had something like two months to work on it.
+We had three or four courses of 4 hours, completely guided to produce a small prototype with three statues that once hovered displayed a small animation.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.spageti.dev/hugo-content/blog/2021/6-june/my-tutored-introduction-to-threejs/"><meta property="article:section" content="hugo-content">
+<meta property="article:published_time" content="2021-06-04T00:00:00+00:00">
+<meta property="article:modified_time" content="2021-06-04T00:00:00+00:00">
+<meta name=twitter:card content="summary">
+<meta name=twitter:title content="My tutored introduction to threejs">
+<meta name=twitter:description content="For this week, I&rsquo;m going to present the project I realized as a end of course evaluation to my threeJs introduction in class by the excellent Denis Labaste, head developper of the company Feelity.
+The context of the project It was a project that I had to complete at the beginning of my third year of university, we had something like two months to work on it.
+We had three or four courses of 4 hours, completely guided to produce a small prototype with three statues that once hovered displayed a small animation.">
+<script src=https://blog.spageti.dev/js/feather.min.js></script>
+<link href=https://blog.spageti.dev/css/fonts.b685ac6f654695232de7b82a9143a46f9e049c8e3af3a21d9737b01f4be211d1.css rel=stylesheet>
+<link rel=stylesheet type=text/css media=screen href=https://blog.spageti.dev/css/main.2f9b5946627215dc1ae7fa5f82bfc9cfcab000329136befeea5733f21e77d68f.css>
+<link id=darkModeStyle rel=stylesheet type=text/css href=https://blog.spageti.dev/css/dark.726cd11ca6eb7c4f7d48eb420354f814e5c1b94281aaf8fd0511c1319f7f78a4.css media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<div class=content><header>
+<div class=main>
+<a href=https://blog.spageti.dev/>🍝 Spageti.dev 🍝</a>
+</div>
+<nav>
+<a href=/>Home</a>
+<a href=/posts>All posts</a>
+<a href=/about>About</a>
+<a href=/tags>Tags</a>
+</nav>
+</header>
+<main>
+<article>
+<div class=title>
+<h1 class=title>My tutored introduction to threejs</h1>
+<div class=meta>Posted on Jun 4, 2021</div>
+</div>
+<section class=body>
+<p>For this week, I&rsquo;m going to present the project I realized as a end of course evaluation to my threeJs introduction in class by the excellent <a href=https://github.com/MrPoulpy>Denis Labaste</a>, head developper of the company <a href=https://www.feelity.fr/>Feelity</a>.</p>
+<h2 id=the-context-of-the-project>The context of the project</h2>
+<p>It was a project that I had to complete at the beginning of my third year of university,
+we had something like two months to work on it.</p>
+<p>We had three or four courses of 4 hours, completely guided to produce a small prototype with three statues that once hovered displayed a small animation.</p>
+<p><img src=/images/three-js/main-scene.png alt="Main scene statue explosion demo"></p>
+<p>In this scene we practiced mesh, texture, camera usage, shadows, shapes, importing 3D assets, instancing,
+moving objects, raytracing to know where the mouse is pointing at&mldr;</p>
+<p>Even if we were encouraged to get creative we were only required to do at minimum the basic scene to get very good grades&mldr;<br>
+I had a lot of fun but went a little overboard with my ambitions on this project.</p>
+<h2 id=my-interpretation>My interpretation</h2>
+<p>I completed the first basic scene pretty fast. I then discussed of what I could add with my tutor.
+The first thing that popped in his mind is adding physics</p>
+<p>If I remember correctly he proposed jokingly to add some kind of gun that would shoot balls at the scene and bounce off of the objects in the scene.</p>
+<p>It took this as a challenge without much thinking of the feasibility of the idea.</p>
+<p>In the end it went pretty well I think, I&rsquo;ll let you be the judge.</p>
+<h3 id=details-on-the-project>Details on the project</h3>
+<p>The main scene was a given, it was the subject of the in-class TPs, pretty straightforward.</p>
+<p>The part where I struggled was the physics, finding the correct engine was difficult, many have convincing arguments, in the end I chose <a href=https://github.com/chandlerprall/Physijs>phisyjs</a> by the amazing chandler prall,
+the main reason being : it uses the naming and architecture conventions of threejs, which is very pleasant.</p>
+<p>A second interesting reason is that the physics computations run in a different thread and don&rsquo;t impact too much on the 3D rendering fluidness (made up this word) of the main scene.</p>
+<p>This engine is built on top of the <a href=https://github.com/kripken/ammo.js/>ammoJs</a> engine which is himself a port of <a href=https://pybullet.org/wordpress/>bullet</a>, the C++ physics engine.</p>
+<p>With my newly found physics toy I went in completely naively without prior planning (generally not a good idea).</p>
+<p>To implement physics I created a second scene in parallel of the main with exactly the same objects, with dynamic behavior for the new balls objects that bounce around and static for the statues and floor.</p>
+<p>To start the balls raining I added a button with a bouncy animation with the library tweenJs, very pleasing to use and intuitive.</p>
+<p>Once I added the bouncy balls to the main scene I created a second scene that play the role of an introduction to the project in the form of a 3D platformer.
+In this introduction scene you play the role of a small white square and jump up on brightly coloured platforms to reach the top, where my name pop from the sides and a button to access the next &ldquo;main&rdquo; scene appear.</p>
+<p>This intro scene was added because I wanted to make something more interactive than a simple button that spawn bouncy balls.</p>
+<p><img src=/images/three-js/intro-scene.png alt="Introduciton scene"></p>
+<p>You can actually see the online project <a href=https://spoogetti.github.io/introScene/index.html>here</a>.</p>
+<p>It was the first ever project that I &ldquo;deployed&rdquo; through github pages and the first ever website only by me distributed to the world !</p>
+<p>Everything is poorly optimized, I have very little knowledge of the tricks I could use to make everything smoother.</p>
+<p>I fell in love with threeJs in this project and plan to use it more in the future, but before that I need a more thorough formation like the one provided by Bruno Simon <a href=https://threejs-journey.xyz/>here</a>, Bruno Simon is the guy who made <a href=https://bruno-simon.com/>this</a>.</p>
+<h2 id=what-i-did-to-make-it-work>What I did to make it work</h2>
+<p>You can edit the project with the IDE of your choice, WebStorm or VSCode are advised here as there is a lot of JS.</p>
+<p>I believe everything is bundled in the github repo, even the huge threeJs lib,
+good thing because I think that the version I use is now completely outdated.</p>
+<p>To run the project you can directly put the index.html in your prefered (not too old please) browser.</p>
+<p>You can also run a local server from the root folder of the project with the following command (if you have php installed) :
+php -S localhost:8080</p>
+<p>The full project is accessible <a href=https://github.com/spoogetti/spoogetti.github.io>here</a>.</p>
+</section>
+<div class=post-tags>
+<nav class="nav tags">
+<ul class=tags>
+<li><a href=/tags/3d>3D</a></li>
+<li><a href=/tags/js>Js</a></li>
+<li><a href=/tags/threejs>ThreeJs</a></li>
+</ul>
+</nav>
+</div>
+</article>
+</main>
+<footer>
+<hr><a class=soc href=https://github.com/spoogetti title=GitHub><i data-feather=github></i></a>|<a class=soc href=https://gitlab.com/Romain_R title=GitLab><i data-feather=gitlab></i></a>|⚡️
+2021 © Spoogetti | <a href=https://github.com/athul/archie>Archie Theme</a> | Built with <a href=https://gohugo.io>Hugo</a>
+</footer>
+<script>feather.replace()</script></div>
+</body>
+</html>
