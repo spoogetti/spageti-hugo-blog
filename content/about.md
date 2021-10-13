@@ -1,9 +1,10 @@
 +++
-title = "About"
-menu = "main"
+title = "About me - A small introduction"
+description = "Details about me"
+date = "2021-10-13"
+aliases = ["about-me","about-spoogetti","contact"]
+author = "Spoogetti - Romain Roubaix"
 +++
-
-# About me - A small introduction 
 
 ## University education
 
@@ -30,7 +31,7 @@ signage).
 
 I am now in a school called Digital Campus in Bordeaux to obtain a master degree, my
 formation is nicknamed "Tech Lead".
-Again this formation in an apprenticeship, I'm working this year for a web, print and communication 
+Again this formation in an apprenticeship, I'm working this year for a web, print and communication
 company called [AWAM](https://www.agence-awam.fr/) in downtown Bordeaux.
 I work there as a full-stack web developer with a small team of 5 very talented colleagues.
 
@@ -44,7 +45,7 @@ diverse development subjects, also to work as a memory of what I used to do.
 
 ## My personality
 
-Everything about my personality can be found following this link :  
+Everything about my personality can be found following this link :
 [Link to 16 personalities](https://www.16personalities.com/profiles/ab383cd23b3cc)
 
 TLDR : I'm a ISFJ-T a turbulent defender, a sentinel and my strategy in life should be constant improvement (which means basically nothing without explanations => no TLDR, go read the link).
@@ -62,12 +63,12 @@ and more recently on [keybr](https://www.keybr.com/profile/e3lbx06), [monkeytype
 ### Competitive programming
 
 Early 2021 I started working on my problem solving skills.
-You can check my progress on Project Euler by adding me as a friend (my friend key : 1770528_pUsdY92K6YVHcr61vRigJbRZVeaJWe5e) 
+You can check my progress on Project Euler by adding me as a friend (my friend key : 1770528_pUsdY92K6YVHcr61vRigJbRZVeaJWe5e)
 and [codeWars](https://www.codewars.com/users/oui/stats)</a>
 
 ### Game development
 
-Early 2021 I also began to learn to use [Godot](https://godotengine.org/) 
+Early 2021 I also began to learn to use [Godot](https://godotengine.org/)
 in order to put down some of my ideas and develop my creativity.
 
 ### Games
@@ -97,4 +98,3 @@ as I began practicing when I was around 12 years old.
 I'm in a constant quest to improve my cardio, so I began practicing long distance running at the end of 2020.
 update : my knees and feet said fu yu, so I'm now switching to jumping rope.
 update 2 : even worse idea, I developed what we call in France the ice wiper syndrome, and now I can only run very small distances before having unbearable pain
-
