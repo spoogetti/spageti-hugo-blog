@@ -48,7 +48,7 @@ A good objective that I give myself every year is to read at least 5 books.
         - Game of Thrones integral 3rd edition
         - Game of Thrones integral 4th edition well under way
         - Many mangas from Junji Ito, japanese author of psychological horror series
-        - Many more that I don't remember
+        - Many more that I don't remember - mostly online scans though
 
 # What now ?
 
@@ -73,7 +73,7 @@ I'd like to learn more about the phoenix framework, I'm not sure if it's worth t
 - Read at least 5 books
 - Finish the remake of the game I made a while ago
 
-## Sport wise:
+## Sports wise:
 - Reach a departemental level in badminton
 
 Running is completely out for the time being.
