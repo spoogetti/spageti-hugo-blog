@@ -75,5 +75,5 @@ module.exports = {
 With the setup of the IDE it makes a pretty good combination :
 [JetBrain's PHPStorm installation process for eslint](https://www.jetbrains.com/help/idea/eslint.html)  
 
-![eslint phpstorm settings](/images/eslint-phpstorm-settings.png)
+![eslint phpstorm settings](/images/linters/eslint-phpstorm-settings.png)
 

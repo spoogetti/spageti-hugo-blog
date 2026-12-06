@@ -27,7 +27,7 @@ I also found a very nicely made "diss track" (it's a zine) about why the qwerty/
 
 I'm using myself a variant of dvorak called the programmer dvorak that aims to improve the position of the special characters to (in a programmer perspective) :  
 
-![dvorak programmer keyboard](/images/dvorak-programmer.png)
+![dvorak programmer keyboard](/images/dvorak/dvorak-programmer.png)
 
 Where I got all the infos to install the programmer dvorak keyboard layout :  
 
@@ -132,7 +132,7 @@ rundll32 Shell32.dll,Control_RunDLL input.dll,,{C07337D3-DB2C-4D0B-9A93-B722A6C1
 It opens a modal and in this modal you want to modify the lines 
 which shows some obscure unused shortcut and obtain a result like follow (with none at the end of each lines):
 
-![optimal keyboard shortcuts](/images/keyboard_switching_shortcuts.png)
+![optimal keyboard shortcuts](/images/dvorak/keyboard_switching_shortcuts.png)
 
 We're now 10 weeks in, I'm still at a comfortable speed of 60 words per minute,
 I feel like I can clear more difficult patterns at my overall speed, but I reached a plateau, it'll now take a lot of time to go much further beyond.
