@@ -46,7 +46,8 @@
 
 ## Archie Config
 
-baseURL = "https://blog.spageti.dev/"
+baseURL = "https://spoogetti.github.io/spageti-hugo-blog/"
+canonifyURLs = true
 languageCode = "en-us"
 title = "🍝 Spageti.dev 🍝"
 theme="hugo-archie"
