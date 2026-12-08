@@ -58,7 +58,7 @@ pygmentscodefencesguesssyntax = true
 [params]
 mode="auto"
 useCDN=false
-subtitle = "Hello, I'm Romain 👋 a fullstack web developer"
+subtitle = "Hi, I'm Romain 👋 Write-ups of my study and side projects (2017 - 2022), with instructions to run them again."
 
 [[params.social]]
 name = "GitHub"
@@ -89,3 +89,8 @@ weight = 3
 name = "Tags"
 url = "/tags"
 weight = 4
+
+[[menu.main]]
+name = "CV (PDF)"
+url = "/cv/romain-roubaix-cv.pdf"
+weight = 5

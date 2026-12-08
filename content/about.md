@@ -6,6 +6,8 @@ aliases = ["about-me","about-spoogetti","contact"]
 author = "Spoogetti - Romain Roubaix"
 +++
 
+> *Written in 2021, while I was still a student. Today I'm a full-stack PHP developer (Laravel, Symfony) with Java / Spring foundations, based in Bordeaux. My [LinkedIn](https://www.linkedin.com/in/romain-roubaix) is up to date, and you can [download my CV](/cv/romain-roubaix-cv.pdf) (PDF, in French).*
+
 ## University education
 
 **Everything written here is also on my [linkedin](https://linkedin.com/in/romain-roubaix) profile, in a much more visual way...**
@@ -29,26 +31,17 @@ This year was a sandwich course too but this time I worked for a young startup c
 DynamicScreen propose a solution to manage fleets of screens displaying information (digital
 signage).
 
-I am now in a school called Digital Campus in Bordeaux to obtain a master degree, my
+I then joined a school called Digital Campus in Bordeaux to obtain a master degree (2020 - 2022), the
 formation is nicknamed "Tech Lead".
-Again this formation in an apprenticeship, I'm working this year for a web, print and communication
-company called [AWAM](https://www.agence-awam.fr/) in downtown Bordeaux.
-I work there as a full-stack web developer with a small team of 5 very talented colleagues.
+Again as an apprenticeship, I worked for a web, print and communication
+company called [AWAM](https://www.agence-awam.fr/) in downtown Bordeaux,
+as a full-stack web developer in a small team of 5 very talented colleagues.
 
 I'm a chill yet determined guy.
 I strive to become a versatile Web Developer to fulfill the projects entrusted to me.
 
-I put online this blog to share to the world my meager knowledge in the form of articles about
-diverse development subjects, also to work as a memory of what I used to do.
-
----
-
-## My personality
-
-Everything about my personality can be found following this link :
-[Link to 16 personalities](https://www.16personalities.com/profiles/ab383cd23b3cc)
-
-TLDR : I'm a ISFJ-T a turbulent defender, a sentinel and my strategy in life should be constant improvement (which means basically nothing without explanations => no TLDR, go read the link).
+I put this blog online to keep a record of my study and side projects,
+with instructions to run them again.
 
 ---
 

@@ -99,5 +99,5 @@ You may need to do a pip install to make it work.
 A local mongoDB installation is not mandatory to make the simulation work, only if you want to play back some simulations.
 A sample configuration file is provided if you want, along with pre-configured simulations, the way all of it works is kinda intuitive I think.
 
-The full project is accessible [here](https://github.com/ME-JAD/projet-python-les-roms).
+The full project is accessible [here](https://github.com/spoogetti/projet-python-petri-box) (my copy of the [team repository](https://github.com/ME-JAD/projet-python-les-roms), with a README and run instructions).
  'Les roms' is the name we gave to our group of work, mainly because we are both named Romain.
