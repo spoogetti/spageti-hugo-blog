@@ -2,6 +2,7 @@
 title: '2022 Objectives'
 tags: ["rant"]
 draft: false
+hidden: true
 date: '2022-01-03'
 ---
 
